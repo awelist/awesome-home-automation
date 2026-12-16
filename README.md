@@ -65,6 +65,7 @@ Home automation integrates technology into residential environments to automate 
 - [Grafana](https://grafana.com/) – Visualization and dashboarding platform.
 - [InfluxDB](https://www.influxdata.com/) – Time series database commonly used for sensor data in home automation.
 - [Prometheus](https://prometheus.io/) – Monitoring system and time series database.
+- [LivingPlan FX Starter Kit](https://github.com/gunerii55-ui/livingplan-ha-3d-floorplan) – MIT-licensed Home Assistant 3D `picture-elements` FX plugin, touch-ripple module, and client-side `%` Spot Picker.
 
 ## Learning & Community
 
