@@ -1,3 +1,4 @@
+
 # Awesome Home Automation [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
@@ -72,6 +73,8 @@ Home automation integrates technology into residential environments to automate 
 - [Home Assistant Community](https://community.home-assistant.io/) – Official forums for Home Assistant users.
 - [r/homeautomation](https://www.reddit.com/r/homeautomation/) – Reddit community for home automation enthusiasts.
 - [Hackster.io Home Automation Projects](https://www.hackster.io/home-automation) – DIY and open-source home automation projects.
+
+- [HomeCostCalcPro](https://homecostcalcpro.com/) – Free home renovation cost calculators to help plan smart-home and home-improvement project budgets (drywall, paint, flooring, and more).
 
 ## Related Awesome Lists
 
