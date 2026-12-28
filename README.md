@@ -45,6 +45,7 @@ Home automation integrates technology into residential environments to automate 
 ## Smart Home Devices
 
 - [Apple TV Power Companion for Control4](https://github.com/corytron/c4-appletv-companion) – Control4 driver that reads the Apple TV's real power state over the local network and turns its room on and off with it.
+- [Camera Model Lookup](https://www.dimitec.ca/camera-lookup/) – Find an IP camera's RTSP address, ports and ONVIF profiles by model number.
 - [ESPHome](https://esphome.io/) – Control ESP8266/ESP32 devices using simple configuration files.
 - [Tasmota](https://tasmota.github.io/docs/) – Open-source firmware for ESP8266/ESP32 smart switches, lights, and sensors.
 - [Zigbee2MQTT](https://www.zigbee2mqtt.io/) – Control Zigbee devices via MQTT and a bridge.
